@@ -1,0 +1,40 @@
+# =======================================================
+# 1. DEPENDENCIAS
+# =======================================================
+
+# Node.js
+**/node_modules
+npm-debug.log
+yarn-error.log
+
+# Frontend (React/Angular build output)
+/frontend/dist
+/frontend/build
+/frontend/out
+.angular/
+
+# =======================================================
+# 2. ARCHIVOS DE ENTORNO
+# =======================================================
+
+# Variables de entorno con credenciales
+.env
+.env.*.local
+.env.production
+
+# =======================================================
+# 3. ARCHIVOS DE SISTEMA OPERATIVO Y EDITOR
+# =======================================================
+
+# macOS
+.DS_Store
+
+# Visual Studio Code
+.vscode/
+
+# =======================================================
+# 4. ARCHIVOS DE DOCKER
+# =======================================================
+
+# Archivos de datos de Docker generados localmente
+/db_data/
